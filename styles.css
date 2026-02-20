@@ -1,0 +1,19 @@
+        body { 
+            font-family: 'Comic Sans MS', cursive; 
+            background: #220033; 
+            color: #fff; 
+            text-align: center; 
+            padding: 50px; 
+        }
+        button { 
+            padding: 25px 50px; 
+            font-size: 28px; 
+            background: linear-gradient(#f00, #00f); 
+            color: #fff; 
+            border: 5px solid #ff0; 
+            cursor: pointer; 
+            transition: all 0.3s; 
+        }
+        button:hover { transform: scale(1.2); }
+        #cool { font-size: 60px; margin-top: 40px; animation: rainbow 2s infinite; }
+        @keyframes rainbow { 0% { color: #f00; } 25% { color: #ff0; } 50% { color: #0f0; } 75% { color: #00f; } 100% { color: #f0f; } }
