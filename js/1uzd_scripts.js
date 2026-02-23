@@ -1,5 +1,5 @@
 launchBtn.addEventListener('click', function() {
-    const b64 = "cHJvZ3JhbcSTdA==";
+    const b64 = "cHJvZ3JhbW3Ek3Q=";
     const bytes = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
     const secret = new TextDecoder('utf-8').decode(bytes);
     document.getElementById('result').innerHTML = secret;
